@@ -1,0 +1,87 @@
+{
+ "source": "https://openrouter.ai/api/v1/models",
+ "fetchedAt": "2026-11-30T04:12:37.348721Z",
+ "note": "Fallback only: used when the live list cannot be fetched. Prices change; the live list wins.",
+ "models": [
+  {
+   "id": "meta-llama/llama-3.1-8b-instruct",
+   "name": "Meta: Llama 3.1 8B Instruct",
+   "prompt": "0.00000005",
+   "completion": "0.00000008",
+   "contextLength": 131072,
+   "maxCompletion": 117964
+  },
+  {
+   "id": "mistralai/mistral-nemo",
+   "name": "Mistral: Mistral Nemo",
+   "prompt": "0.000000029",
+   "completion": "0.00000003",
+   "contextLength": 131072,
+   "maxCompletion": 16384
+  },
+  {
+   "id": "google/gemma-3-27b-it",
+   "name": "Google: Gemma 3 27B",
+   "prompt": "0.00000008",
+   "completion": "0.00000016",
+   "contextLength": 131072,
+   "maxCompletion": 16384
+  },
+  {
+   "id": "mistralai/mistral-small-3.2-24b-instruct",
+   "name": "Mistral: Mistral Small 3.2 24B",
+   "prompt": "0.000000075",
+   "completion": "0.0000002",
+   "contextLength": 256000,
+   "maxCompletion": 16384
+  },
+  {
+   "id": "amazon/nova-lite-v1",
+   "name": "Amazon: Nova Lite 1.0",
+   "prompt": "0.00000006",
+   "completion": "0.00000024",
+   "contextLength": 300000,
+   "maxCompletion": 5120
+  },
+  {
+   "id": "openai/gpt-4.1-nano",
+   "name": "OpenAI: GPT-4.1 Nano",
+   "prompt": "0.0000001",
+   "completion": "0.0000004",
+   "contextLength": 1047576,
+   "maxCompletion": 942818
+  },
+  {
+   "id": "openai/gpt-4o-mini",
+   "name": "OpenAI: GPT-4o-mini",
+   "prompt": "0.00000015",
+   "completion": "0.0000006",
+   "contextLength": 128000,
+   "maxCompletion": 16384
+  },
+  {
+   "id": "qwen/qwen-2.5-72b-instruct",
+   "name": "Qwen2.5 72B Instruct",
+   "prompt": "0.00000036",
+   "completion": "0.0000004",
+   "contextLength": 32768,
+   "maxCompletion": 16384
+  },
+  {
+   "id": "meta-llama/llama-3.3-70b-instruct",
+   "name": "Meta: Llama 3.3 70B Instruct",
+   "prompt": "0.00000059",
+   "completion": "0.00000079",
+   "contextLength": 131072,
+   "maxCompletion": 32768
+  },
+  {
+   "id": "openai/gpt-4.1-mini",
+   "name": "OpenAI: GPT-4.1 Mini",
+   "prompt": "0.0000004",
+   "completion": "0.0000016",
+   "contextLength": 1047576,
+   "maxCompletion": 32768
+  }
+ ]
+}

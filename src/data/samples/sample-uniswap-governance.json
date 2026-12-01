@@ -1,0 +1,12 @@
+{
+ "id": "sample-uniswap-governance",
+ "kind": "sample",
+ "title": "Uniswap proposal phases",
+ "reportId": "uniswap-governance-process",
+ "instruction": "List each phase of a proposal with its timeframe and quorum, quoting the lines that state them.",
+ "modelA": "mistralai/mistral-nemo",
+ "modelB": "openai/gpt-4o-mini",
+ "note": "Both answers were written by the THREVA team to show the checker at work. They are not output of the models named in the slots.",
+ "answerA": "1. Request for Comment: \"Timeframe: At least 7 days\" on the forum.\n2. Temperature Check: 5 days on Snapshot with a quorum of 10M UNI.\n3. Governance Proposal: \"2 day waiting period, 7 day voting period, 2 day timelock\" and a quorum of \"40M UNI votes in favor\".",
+ "answerB": "- Phase 1, RFC: at least 7 days of discussion.\n- Phase 2, Temperature Check: \"Set the poll duration to 5 days\", and \"There must be at least 15M UNI Yes votes to move onto Phase 3.\"\n- Phase 3, onchain vote: 2 days of waiting, a 7 day vote and a 3 day timelock, with 40M UNI in favour."
+}

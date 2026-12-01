@@ -1,0 +1,12 @@
+{
+ "id": "sample-eth-supply",
+ "kind": "sample",
+ "title": "ETH supply after The Merge",
+ "reportId": "eth-supply-merge",
+ "instruction": "Summarise how ETH supply changed after The Merge and quote the sentences you rely on.",
+ "modelA": "meta-llama/llama-3.1-8b-instruct",
+ "modelB": "openai/gpt-4.1-mini",
+ "note": "Both answers were written by the THREVA team to show the checker at work. They are not output of the models named in the slots.",
+ "answerA": "After The Merge, new ETH comes only from staking. The report says \"Since The Merge, issuance on the execution layer is now zero.\" Before the change, \"miners were issued approximately 13,000 ETH/day\", while stakers now receive about 1,700 ETH per day.\n\nThe total supply was ~120.52 million ETH at The Merge. The report also states that \"ETH issuance fell by 90% overnight\", and annual inflation is now about 0.25%.\n\nFee burning can offset issuance when the average gas price is at least 16 gwei.",
+ "answerB": "Issuance dropped sharply because miners no longer receive new ETH.\n\n> Since The Merge, only the ~1,700 ETH/day remains, dropping total new ETH issuance by ~88%\n\nBefore The Merge the total annualized issuance rate was about 4.61%; after it, \"Total annualized issuance rate: ~0.52%\". The report explains that \"Execution layer issuance since The Merge is zero.\"\n\nThe burn works against issuance: \"If an average gas price of at least 16 gwei is observed for a given day, this effectively offsets the ~1,700 ETH that is issued to validators\". The report does not give a current supply figure beyond ~120,520,000 ETH at the time of The Merge in September 2022."
+}
