@@ -138,7 +138,7 @@ The site offers to add it when you connect.
 
 ## Token
 
-$THREVA is the community token of Threva on Robinhood Chain. Contract address: announced on https://threva.xyz at launch.
+$THREVA is the community token of Threva on Robinhood Chain. Contract address: `0x03054b4305ad2df7e39524d04febe9c4cf65875f` ([explorer](https://robinhoodchain.blockscout.com/token/0x03054b4305ad2df7e39524d04febe9c4cf65875f)); the same address is on https://threva.xyz/token.
 It has no promised value. Token features (for example credits for batch comparisons) are concepts and are not built.
 
 ## Deploy your own
