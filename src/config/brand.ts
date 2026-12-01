@@ -21,8 +21,8 @@ const SLUG = "threva";
 /** Shown upper case everywhere. The only place the ticker is written. */
 const TICKER = "THREVA";
 const DOMAIN = "threva.xyz";
-/** X account of the project. The order gave only "https://x.com/": no handle yet, so every X link stays hidden. */
-const X_HANDLE = "";
+/** X account of the project (without the @). Empty hides every X link. */
+const X_HANDLE = "threva_xyz";
 
 export const BRAND = {
   name: NAME,

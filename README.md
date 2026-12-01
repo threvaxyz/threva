@@ -20,8 +20,8 @@ This repository is the working code behind https://threva.xyz.
   show the checker, badged as samples, with no actual cost. Their source checks are always computed live in the browser.
 - **Live data.** Model ids and per-token prices are read from OpenRouter's public model list (no key, cached 30 minutes, the
   fetch time is shown). Chain facts (head block, gas, Chainlink ETH/USD) come from Robinhood Chain's RPC.
-- **The contract** `ThrevaRunRegistry` (with the internal library `ThrevaScore`) is written and tested but **not deployed
-  yet**. It stores hashes, model ids, costs and check counts of a run, the researcher's pick per task (supersedable with a
+- **The contract** `ThrevaRunRegistry` (with the internal library `ThrevaScore`) is written, tested and **live on
+  Robinhood Chain** at `0xd529411d0c7cd9b87e889e91a0e6a07eaa5e52f7`. It stores hashes, model ids, costs and check counts of a run, the researcher's pick per task (supersedable with a
   reason) and independent re-checks. It holds no funds and has no owner.
 - **What nothing here claims.** The source check shows what the report supports; it does not prove an answer right. No model
   grades another. Simulated or sample figures are labelled. $THREVA has no promised value and nothing on the site needs it.
@@ -71,6 +71,8 @@ A browser end-to-end run on an anvil fork with chain id 4663 passed 8 of 8 (wall
 estimate, refused bad inputs, dry runs, anchoring, pick, re-check by a second wallet, `/api/proof` counts) and
 `verify-deployment` printed MATCH for the real deployment and refused a wrong address; the contract creation used
 2,203,251 gas there. Not run: a live model call (no OpenRouter key was available while building).
+1 Dec 2026: the registry was deployed on Robinhood Chain mainnet and `verify-deployment` printed MATCH for it; `npm test`
+49 pass / 0 fail; `next build` 27 prerendered pages.
 
 ## Look at the site
 
@@ -89,7 +91,7 @@ across server instances.
 
 | Contract | Address | Explorer |
 |---|---|---|
-| ThrevaRunRegistry | not deployed yet | — |
+| ThrevaRunRegistry | `0xd529411d0c7cd9b87e889e91a0e6a07eaa5e52f7` (block 127316923) | [explorer](https://robinhoodchain.blockscout.com/address/0xd529411d0c7cd9b87e889e91a0e6a07eaa5e52f7) |
 
 `ThrevaRunRegistry` records comparison runs by hash (report, instruction, both answers) with the two model ids, estimated
 and actual cost in micro-USD, the packed source-check tallies, flags (sample, actual cost known) and the Robinhood Chain
@@ -102,11 +104,12 @@ no funds held.
 ## Verify a deployment
 
 ```
-npm run verify-deployment -- --registry <address> --registry-tx <creation tx hash>
+npm run verify-deployment -- --registry 0xd529411d0c7cd9b87e889e91a0e6a07eaa5e52f7 --registry-tx 0x879b041e7a6ae997605539a49802546e8b794db0ab255d704b37677421c45372
 ```
 
 The script compares the bytecode on Robinhood Chain with the build in this repository and prints MATCH or the first
-difference. `VERIFY_RPC_URL` may point it at another RPC.
+difference. `VERIFY_RPC_URL` may point it at another RPC. On 1 Dec 2026 it printed MATCH for the live registry: runtime
+byte for byte, creation input exactly this build's creation code (no constructor arguments).
 
 ## Add the network to your wallet
 
@@ -153,9 +156,9 @@ only):
 | `ROBINHOOD_RPC_URL` | Private RPC for server reads | https URL |
 | `NEXT_PUBLIC_WALLETCONNECT_PROJECT_ID` | WalletConnect in the wallet dialog | 32 hex characters |
 
-After the deploy, check `/` (200), `/api/health` (`"ok": true`) and `/api/models` (a list with prices). For the contract:
-no constructor arguments; deploy it, put the address, block and creation tx into `src/config/contracts.ts`, then run
-`npm run verify-deployment`.
+After the deploy, check `/` (200), `/api/health` (`"ok": true`) and `/api/models` (a list with prices). For your own copy of
+the contract: no constructor arguments; deploy it (for example with `forge create`), put the address, block and creation tx
+into `src/config/contracts.ts`, then run `npm run verify-deployment`.
 
 ## Contributing
 

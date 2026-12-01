@@ -21,7 +21,7 @@ const STATUS = [
   ["Live model calls (OpenRouter)", "Prototype; needs the owner's key on the server"],
   ["Deterministic source check of quotes and numbers", "Prototype, runs in your browser"],
   ["Pick saved in this browser", "Prototype, runs now"],
-  ["Run anchoring, picks and re-checks on Robinhood Chain", "Contract built and tested; not deployed yet"],
+  ["Run anchoring, picks and re-checks on Robinhood Chain", registryLive() ? "Prototype, live on Robinhood Chain" : "Contract built and tested; not deployed yet"],
   ["Batch runs over many reports, team workspaces", "Concept"],
   ["Token features", "Concept: nothing on this site needs the token"],
 ];
