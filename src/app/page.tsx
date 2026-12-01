@@ -100,18 +100,11 @@ export default function Home() {
       <JsonLd data={[appLd, faqLd(FAQ.map((f) => ({ q: f.q, a: f.a })))]} />
       <Parallax />
       <section className="hero" data-parallax="0.35" data-testid="hero">
-        <div className="layer" style={{ "--depth": "0.15" } as React.CSSProperties} aria-hidden="true">
+        <div className="layer photo" style={{ "--depth": "0.3" } as React.CSSProperties} aria-hidden="true">
           { }
-          <img src="/art/hero-far.webp" alt="" width={2400} height={700} />
+          <img src="/art/hero-background.webp" alt="" width={1920} height={1080} fetchPriority="high" decoding="async" />
         </div>
-        <div className="layer" style={{ "--depth": "0.3" } as React.CSSProperties} aria-hidden="true">
-          { }
-          <img src="/art/hero-mid.webp" alt="" width={2400} height={620} />
-        </div>
-        <div className="layer" style={{ "--depth": "0.55" } as React.CSSProperties} aria-hidden="true">
-          { }
-          <img src="/art/hero-forest.webp" alt="" width={2400} height={420} />
-        </div>
+        <div className="veil" aria-hidden="true" />
         <div className="fade" aria-hidden="true" />
         <div className="content frame">
           <h1 className="h1 hero-rise mx-auto max-w-[900px]">

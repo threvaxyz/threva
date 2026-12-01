@@ -42,8 +42,8 @@ export const BRAND = {
   x: X_HANDLE ? `https://x.com/${X_HANDLE}` : "",
   hasX: X_HANDLE.length > 0,
   xHandle: X_HANDLE ? `@${X_HANDLE}` : "",
-  /** Public source repository: none yet, so the link stays hidden. */
-  github: "https://github.com/",
+  /** Public source repository (open source, MIT). */
+  github: "https://github.com/threvaxyz/threva",
   /** Private security reports when the repository's Security tab is not available. */
   securityEmail: `security@${DOMAIN}`,
   ca: CA,
