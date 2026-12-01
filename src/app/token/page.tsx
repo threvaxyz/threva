@@ -15,7 +15,7 @@ export default function TokenPage() {
           <div className="card card-pad grid gap-4">
             <div className="flex items-center gap-3">
               { }
-              <img src="/art/mark.webp" alt="" width={48} height={48} className="rounded-[14px]" />
+              <img src="/brand/mark-tile.webp?v=0107c664" alt={`${BRAND.symbol} logo`} width={48} height={48} className="rounded-[14px]" />
               <div>
                 <div className="h3">{BRAND.tokenName}</div>
                 <div className="mono text-[12px] text-[var(--muted)]">{BRAND.symbol} · {CHAIN.name} · gas ETH</div>

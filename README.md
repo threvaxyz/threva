@@ -39,7 +39,7 @@ This repository is the working code behind https://threva.xyz.
 | `src/data/` | Report snapshots (`reports/*.txt` + `index.json` with sha256), the sample runs and a dated model-price fallback. |
 | `contracts/` | Solidity sources (`src/`) and Foundry tests (`test/`): unit, fuzz, invariant and fork tests. |
 | `scripts/` | `verify-deployment`, the contract artifact builder and `fetch-reports` (re-fetches the report snapshots). |
-| `public/` | Generated landscape art, the mark and wallet logos. |
+| `public/` | Brand files, the hero photo, generated landscape panels and wallet logos. |
 
 ## Run the tests
 
